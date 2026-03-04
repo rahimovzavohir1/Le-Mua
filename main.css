@@ -1,0 +1,251 @@
+body{
+    background: #df046e;
+    font-family: Arial, Helvetica, sans-serif;
+}
+  .products{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:15px;
+    padding:15px;
+  }
+  .card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:14px;
+  }  
+  .price{
+    font-weight:bold;
+    margin-top:5px;
+  }
+  .title{
+    color:#a49ea4;
+    font-size:14px;
+  }
+  .buy{
+    margin-top:auto;
+    background:#df046e;
+    color:white;
+    border:none;
+    padding:11px;
+    border-radius:14px;
+    font-weight:600;
+  }
+  .card{
+    background:white;
+    border-radius:18px;        
+    padding:12px;
+
+    border:1px solid #eee;      
+    box-shadow:0 4px 12px rgba(0,0,0,0.06); 
+    display:flex;
+    flex-direction:column;
+    transition:0.3s;
+  }
+  .img-box{
+    width:100%;
+    height:180px;
+    overflow:hidden;
+    border-radius:14px;
+  }
+  .price{
+    margin-bottom:1px;
+  }
+  .title{
+    margin-top:5px;
+  }
+.navbar {
+  background: white;
+  padding: 5px 40px;
+  border-radius: 10px;
+}
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color:#df046e ;
+}
+
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #df046e;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu li a:hover {
+  color: #df046e;
+}
+
+
+.nav-icons a {
+  color: white;
+  font-size: 20px;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+  }
+}
+
+.atirlar{
+   display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:15px;
+    padding:15px;
+}
+.uxodkosmetika {
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:15px;
+    padding:15px;
+    grid-template-columns: repeat(4,1);
+    max-width: 1200px;
+    margin: auto;
+}
+.uxodkosmetika img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow:  0 2px 5px rgb(rgb(226, 50, 147), green, blue);
+}
+
+.navbar {
+  background: #f5b3c8;
+  padding: 10px 30px;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-menu li {
+  position: relative;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+.arrow {
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  background: #fff;
+  border-radius: 8px;
+  min-width: 150px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 8px 0;
+  z-index: 100;
+}
+
+.dropdown-content li {
+  padding: 8px 15px;
+}
+
+.dropdown-content li a {
+  color: #000;
+}
+
+.dropdown-content li:hover {
+  background: #f3d3df;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.dropdown-content {
+  position: absolute;
+  top: 0;
+  left: 100%;
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  position: relative;
+  z-index: 1;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  padding: 10px 15px;
+  display: block;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+  width: 150px;
+  border-radius: 10px;
+  display: none;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li a {
+  padding: 8px 10px;
+  display: block;
+  color: black;
+}
+
+.dropdown-menu li a:hover {
+  background: pink;
+  border-radius: 8px;
+}
+.tushlar{  
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:15px;
+  padding:15px;
+}
+.tushlar img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow:  0 2px 5px rgb(rgb(226, 50, 147), green, blue);
+}
